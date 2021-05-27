@@ -1,7 +1,7 @@
 ### [Home](home)
 
 - [Hello World](Home)
-- [Foo](foo)
+- [Foo](section test)
 - [Bar](bar)
 
 ---
