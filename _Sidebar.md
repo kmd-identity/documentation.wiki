@@ -5,7 +5,7 @@
   - [SAML](GetStarted-SAML)
   - OpenID (coming soon)
 - Identity Providers
-  - [Pre-select Identity Provider](PreselectIdentityProvider.md)
+  - [Pre-select Identity Provider](PreselectIdentityProvider)
   - NemLog-in3
     - [Test users](IdentityProvider-NemLogin3-TestUsers)
 - [Contact KMD Identity](ContactKMDIdentity)
