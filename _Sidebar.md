@@ -7,3 +7,4 @@
 - Identity Providers
   - NemLog-in3
     - [Test users](IdentityProvider-NemLogin3-TestUsers)
+- [Contact KMD Identity](ContactKMDIdentity)
