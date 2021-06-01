@@ -2,7 +2,7 @@
 
 Have a look at our [sample and test applications](SampleAndTestApps) for inspiration.
 - Have a valid FOCES certificate from NETS. It will be used for signing and encryption purposes.
-- Have an unique SAML EntityID/Relying Party identifier. The recommended standard for EntityID is https://saml.schemas.[PRODUCTNAME].[ORGANIZATION].dk/realm/[ORGANIZATION].[PRODUCTNAME].[ENVIRONMENT]
+- Have a unique SAML EntityID/Relying Party identifier. The recommended standard for EntityID is https://saml.schemas.[PRODUCTNAME].[ORGANIZATION].dk/realm/[ORGANIZATION].[PRODUCTNAME].[ENVIRONMENT]
   - Examples:
     - https://saml.schemas.testproduct.kmd.dk/realm/kmd.testproduct.local
     - https://saml.schemas.testproduct.kmd.dk/realm/kmd.testproduct.dev
