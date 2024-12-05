@@ -36,4 +36,4 @@ Some IdPs return a set of claims that differ from the standard set described abo
 They use subsets of the [OIOSAML 3 Web SSO Profile](https://digst.dk/it-loesninger/nemlog-in/anvendelse/oiosaml-3/) specification. For details, please consult the documentation provided by those IdPs.
 
 ## Note
-KMD Identity also supports setting up product-specific integrations that can forward an arbitrary set of claims as agreed upon with the product owners and their customers. As these are product-specific they are beyond the scope of this document.
+KMD Identity also supports setting up product-specific integrations that can forward an arbitrary set of claims as agreed upon by the product owners and their customers. As these are product-specific they are beyond the scope of this document.
