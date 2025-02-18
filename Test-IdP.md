@@ -18,15 +18,16 @@ The first step will be to configure the KMD.Identity.TestApplications.SAML.MVCCo
 the SAML metadata endpoint exposed by the Test IdP. To do this, you must update the `IdPMetadata`
 endpoint in the appsettings.json file of that project to have this value:
 
-    https://testidp.identity.kmd.dk/saml/metadata?postLoginUrl=post|https://localhost:44350/Auth/AssertionConsumerService&postLogoutUrl=post|https://localhost:44350/Auth/LoggedOut&interactive=true
+    https://testidp.identity.kmd.dk/saml/metadata/postLoginUrl/cG9zdHxodHRwczovL2xvY2FsaG9zdDo0NDM1MC9BdXRoL0Fzc2VydGlvbkNvbnN1bWVyU2VydmljZQ==/postLogoutUrl/cG9zdHxodHRwczovL2xvY2FsaG9zdDo0NDM1MC9BdXRoL0xvZ2dlZE91dA==/interactive/true/idpmode/standard
 
-In the url, `localhost:44350` should be the address where the test application is running. If
+In the above url, the two url encoded parts are the login and a logout endpoints for the
+localhost:44350 application. It should be the address where the test application is running. If
 you do not want to use custom claims, just replace `true` with `false` at the end.
 
 The endpoint you just configured is specific to our test application. To help you create a correct
-URL for your own client system, we provide a helper page. See the
-[Metadata URL Generator](#metadata-url-generator) section below for more information on where to find
-and how to use this tool.
+URL for your own client system (and to avoid having to manually url encode the endpoints), we provide
+a helper page. See the [Metadata URL Generator](#metadata-url-generator) section below for more
+information on where to find and how to use this tool.
 
 Once the configuration has been updated the application is configured to use the Test IdP and you
 just need to start the application. As it starts you will see a login link which will initiate the login
