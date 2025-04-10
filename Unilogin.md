@@ -10,7 +10,7 @@ Step 1 - Register your application(s) with KMD Identity. See the "Get Started" p
 Step 2 - Have the integration enabled for your application. Follow the instructions on [this page](https://github.com/kmd-identity/documentation/wiki/Identity-Providers), which detail the requirements to use a specific integration, what we need to know from you and how to contact us.
 
 ## Unilogin test users
-Unilogin has published a small number of test user credentials for use in their Ekstern Test (ET) environment [here](https://viden.stil.dk/display/OFFSKOLELOGIN/Testbrugere).
+Unilogin has published a small number of test user credentials for use in their Ekstern Test (ET) environment [here](https://viden.stil.dk/pages/viewpage.action?pageId=173736868).
 
 ## Unilogin LoA (Level of Assurance) and NSIS levels
 Unilogin has a list of different Unilogin LoA levels and the corresponding NSIS LoA levels [here](https://viden.stil.dk/display/OFFSKOLELOGIN/Sikringsniveauer+-+Level+of+Assurance+%28LoA%29+og+NSIS).
