@@ -22,7 +22,7 @@ or <br>
 1) During a login flow KMD Identity will call your registered custom claims endpoint.
 2) The endpoint will return a JSON response which includes the "requirecpr" property. 
 3) KMD Identity will ask the user for their CPR. <br>
-4) The users input will be validated through a NemLog-in service called ​PID cpr-match. <br>
+4) The users input will be validated through a NemLog-in service called ​Subject CPR-match. <br>
 5) The CPR will be included in the issued token from KMD Identity. <br>
 
 ## Important to note
