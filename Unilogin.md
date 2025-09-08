@@ -19,9 +19,11 @@ Unilogin has a list of different Unilogin LoA levels and the corresponding NSIS 
 By default, KMD Identity integrates to Unilogin requesting what is also their "default" logon method. The default is currently that the user is asked to logon using their username and password (one-factor authentication). The user can optionally decide to authenticate with NemID/MitID through two-factor authentication.
 
 Upon request KMD Identity can enable your application to be able to select the logon method. Once enabled you can add a query parameter named "accr" to your logon request. Values that can be sent using this parameter are: 
-* OneFactor 
-* TwoFactor
+* Loalow 
+* Loasubstantial 
 * AdultVerified
+* OneFactor [DEPRECATED]
+* TwoFactor [DEPRECATED]
 
 KMD Identity will map these to the ones supported by Unilogin, and add them to the SAML request that the user is then redirected to make towards Unilogin.<br>
 Unilogin will prompt the user to use the correct logon method if it receives a request for a level higher than one-factor (default).<br>
