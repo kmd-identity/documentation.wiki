@@ -4,7 +4,7 @@ KMD Identity supports federation with an ever increasing list of Identity Provid
 
 To enable your application to use 1 or more of these IdPs you must:
 * Meet the requirements in: [Who can use KMD Identity?](https://github.com/kmd-identity/documentation/wiki/Who-can-use-KMD-Identity)
-* Also meet the requirements specified for that IdP in the tables below.
+* Also meet the requirements specified for that IdP in the list.
 * Then you can [Contact KMD Identity](https://github.com/kmd-identity/documentation/wiki/Contact-KMD-Identity) and tell us which IdP(s) you would like to have enabled for your application and describe how you fulfill the requirements. Remember to include the entityid (client id or relying party identifier) of the application.
 
 ## Preselect Identity Provider using domain_hint
