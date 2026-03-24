@@ -22,8 +22,6 @@ Upon request KMD Identity can enable your application to be able to select the l
 * Loalow 
 * Loasubstantial 
 * AdultVerified
-* OneFactor [DEPRECATED]
-* TwoFactor [DEPRECATED]
 
 KMD Identity will map these to the ones supported by Unilogin, and add them to the SAML request that the user is then redirected to make towards Unilogin.<br>
 Unilogin will prompt the user to use the correct logon method if it receives a request for a level higher than one-factor (default).<br>
