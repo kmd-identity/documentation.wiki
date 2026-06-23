@@ -20,13 +20,17 @@ When this happens the refresh token is rotated, a new one is issued and the old 
 **Note** that the expiration of the refresh token remains the same. <br>
 Rotation can be disabled by [contacting KMD Identity](Contact-KMD-Identity) and supplying your application ID, but we do not recommend it. 
 
+You can also contact KMD Identity to enable sliding expiration of refresh tokens for mobile apps, provided that device security measures (PIN code and/or biometric authentication) are enforced and a mechanism for refresh token revocation is implemented. When this is enabled, rotating a refresh token (as described above) can extend the lifetime of the new refresh token rather than keeping the same lifetime. The size of this extended window can be configured separately from the lifetime of the initial refresh token. We enforce a maximum limit of 90 days beyond which point you cannot extend the refresh token any more. This limit can be reduced but not increased further. Enabling sliding expiration allows users to only rarely having to sign in, as long as the refresh token is rotated regularly.
+
+For more details about the recommendations by Digitaliseringsstyrelsen regarding refresh tokens, see section 5 in https://digst.dk/media/u2lf1pvo/oio-openid-connect-profiles.pdf.
+
 If you wish to revoke a refresh token it can be done by making a POST request to https://identity.kmd.dk/adfs/oauth2/revoke/ endpoint, with the body containing a parameter named “token” and the value of the refresh token. The Content-Type must be: application/x-www-form-urlencoded. This makes the token invalid. 
 
 
 ### Can lifetime of tokens be changed in KMD Identity?
 The lifetime of tokens in KMD Identity are based on:
 * Best practices - Short lived tokens reduces the risk of tokens being used for malicious purposes
-* A fine balance between giving users a good user experience while at the same time comply with the policies of the Identity Provider doing the actual authentication and thereby deciding how long a token should be valid
+* A fine balance between giving users a good user experience while at the same time complying with the policies of the Identity Provider doing the actual authentication and thereby deciding how long a token should be valid
 
 While it is possible to change the lifetime of certain tokens issued by KMD Identity, we strongly recommend **not** changing the lifetime of any token for your application due to the security implications. It can be a violation of the policies from the Identity Provider. Be advised that the application is responsible and bears the risk for the validity and security quality of such authentications and KMD Identity can in no way be held responsible.
 
