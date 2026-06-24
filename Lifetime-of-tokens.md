@@ -27,7 +27,7 @@ For more details about the recommendations by Digitaliseringsstyrelsen regarding
 If you wish to revoke a refresh token it can be done by making a POST request to https://identity.kmd.dk/adfs/oauth2/revoke/ endpoint, with the body containing a parameter named “token” and the value of the refresh token. The Content-Type must be: application/x-www-form-urlencoded. This makes the token invalid. 
 
 
-### Can lifetime of tokens be changed in KMD Identity?
+### Considering changing lifetime of tokens from KMD Identity?
 The lifetime of tokens in KMD Identity are based on:
 * Best practices - Short lived tokens reduces the risk of tokens being used for malicious purposes
 * A fine balance between giving users a good user experience while at the same time complying with the policies of the Identity Provider doing the actual authentication and thereby deciding how long a token should be valid
