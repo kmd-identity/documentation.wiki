@@ -3,7 +3,7 @@
 KMD Identity supports using the custom claims feature to deny a user access to an application. <br>
 If the custom claims endpoint returns a claim with type http://access.userforbidden, it indicates that the user must not be allowed to continue the authentication flow for the application.
 If the claim is present, any other claims returned by the endpoint are ignored. <br>
-Note that is only recommended to use this claim for applications that are unable to evaluate the issued token and perform their own authorization handling after authentication.
+Note that it is only recommended to use this claim for applications that are unable to evaluate the issued token and perform their own authorization handling after authentication.
 
 
 Only the claim type is evaluated by KMD Identity. The claim value is ignored and can contain any value. 
