@@ -5,7 +5,8 @@ This claim allows the custom claims endpoint to indicate that the user must not 
 Note that is only recommended to use this claim for applications that are unable to evaluate the issued token and perform their own authorization handling after authentication.
 
 
-Only the claim type is evaluated by KMD Identity. The claim value is ignored and can contain any value. Example: `{ "http://access.userforbidden": "AnyValue" }`
+Only the claim type is evaluated by KMD Identity. The claim value is ignored and can contain any value. 
+Example: `{ "http://access.userforbidden": "AnyValue" }`
 
 ## Authentication flow
 
