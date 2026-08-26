@@ -5,7 +5,7 @@
 - [Claims to expect](Claims-to-expect)
 - [Services](Services)
   - [Custom Claims](https://github.com/kmd-identity/documentation/wiki/Custom-Claims)
-    - [Denying a user access using Custom Claims](https://github.com/kmd-identity/documentation/wiki/Denying-a-user-access-using-custom-claims)
+    - [Denying a user access using custom claims](https://github.com/kmd-identity/documentation/wiki/Denying-a-user-access-using-custom-claims)
   - [FlowId](https://github.com/kmd-identity/documentation/wiki/FlowId)
   - [LegacyIntegration](https://github.com/kmd-identity/documentation/wiki/Migration-from-NemAdgangProxy-and-Nemadgang1-to-LegacyIntegration)
   - [Test IdP](https://github.com/kmd-identity/documentation/wiki/Test-IdP)
