@@ -3,7 +3,7 @@ The more information you provide when creating a service request or incident, th
 
 Always include:
 - Always write in English
-- Describe the issue or question in the description field?
+- Describe the issue or question in the description field
 - Which application (entityId/client_id)?
 
 Specific to incidents:
