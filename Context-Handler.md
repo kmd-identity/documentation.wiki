@@ -22,7 +22,7 @@ Step 1 - [Contact KMD Identity](Contact-KMD-Identity) and specify:
 
 - EntityId that is going to be used by the "user-facing application" (brugervendt system) in Context Handler. Note that this EntityId must be unique in Context Handler. If possible, we recommend reusing the EntityId of the SAML application that you have registered with KMD Identity. Alternatively (if you are using OpenID) we suggest using our [naming convention](https://github.com/kmd-identity/documentation/wiki/SAML-Get-started) for SAML applications to generate the EntityId.
 
-- Arrange to send a valid OCES3 certificate to KMD Identity via a secure channel (private key and password included). It will be used for signing and decryption purposes. Note that this certificate must also be unique in Context Handler. For production integrations, a FOCES production certificate must be used. For "Ekstern Test" integrations, FOCES devtest4 certificates must be used.
+- Arrange to send a valid OCES3 certificate to KMD Identity via a secure channel (private key and password included). It will be used for signing and decryption purposes. Note that this certificate must also be unique in Context Handler. For both production and exttest integrations, an OCES production system certificate must be used. See https://digitaliseringskataloget.dk/teknik/certifikater for details.
 
 - The EntityID of the application you have registered with KMD Identity that should be allowed to use this Context Handler integration. For OpenID applications the ClientID, for SAML applications the Relying Party Identifier. 
 
