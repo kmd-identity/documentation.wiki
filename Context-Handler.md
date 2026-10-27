@@ -37,14 +37,13 @@ To access it you need:
 * A MitID Erhverv user with a MitID
 * The necessary rights/roles.
 
-To get a MitID Erhverv user, use the standard procedure to make such a request in your organization. The details of which is beyond the scope of this document.
+To get a MitID Erhverv user, use the standard procedure to make such a request in your organization. The details of which are beyond the scope of this document.
 
 Once you have an employee certificate the next step is to request the roles needed to access the "administrationsmodul".
 
-* Go to https://brugeradministration.nemlog-in.dk/ 
-* Select the “MitID” tab
+* Go to https://erhvervsadministration.nemlog-in.dk/ 
 * Login using your MitID Erhverv users MitID
-* Click on “My Profile” to see the list of “User Rights” 
+* Expand the "Rettigheder" section
 * Depending on your specific needs, you must request a subset of the following rights: 
   * KOMBIT STS Administrationsmodulet (test) Aftaleadministrator 
   * KOMBIT STS Administrationsmodulet (test) Leverandøradministrator 
@@ -52,21 +51,19 @@ Once you have an employee certificate the next step is to request the roles need
   * KOMBIT STS Administrationsmodulet (test) Rolleadministrator 
   * KOMBIT STS Administrationsmodulet Leverandøradministrator 
   * KOMBIT STS Administrationsmodulet Organisationsadministrator 
-* The first 4 rights corresponds to their test environment. The last 2 for production environment. 
-* Here is a link to [KOMBIT's documentation](https://digitaliseringskataloget.dk/files/integration-files/080720221305/Vejledning%20til%20NemLogin.pdf) which describes the flow from the point of view of the administrator approving the requests. This document also contains descriptions of what each user right/role does.
+* The first 4 rights corresponds to their test environment. The last 2 are for the production environment. 
+* Here is a link to [KOMBIT's documentation](https://digitaliseringskataloget.dk/files/integration-files/080720221305/Vejledning%20til%20NemLogin.pdf). This document contains descriptions of what each user right/role does, but the description of the flow from the point of view of the administrator approving requests is out of date since it still refers to "NemLog-in Brugeradministration" which has been replaced by MitID Erhverv's administration interface.
 
 If you are missing any of the above rights then:
-* Click on “Get more rights” 
-* Expand KOMBIT (Do NOT put a checkmark in KOMBIT, otherwise you’ll try to get access to all the roles). 
+* Click on “Søg om rettigheder” 
+* Expand "KOMBIT (Kommunernes it-fællesskab)" 
 * Find the rights you are missing and select them (checkbox) 
-* Write a comment stating why it is you need the rights that you are requesting.
-* Click on “Send request” 
+* Click "Næste" and write a comment stating why it is you need the rights that you are requesting.
+* Click "Næste" again and submit the request.
 
 Once you have the necessary rights, proceed to log-in to Administrationsmodul. 
-* Test environment: https://exttestwww.serviceplatformen.dk/administration/ 
-  * Click on “Log på” and then “Administrationsmodulet (exttest)”
-* Production environment: https://www.serviceplatformen.dk/administration/ 
-  * Click on "Log på" and then “Administrationsmodulet (produktion)”
+* Test environment ("Eksternt testmiljø"): https://admin-test.serviceplatformen.dk/
+* Production environment ("Produktionsmiljø"): https://admin.serviceplatformen.dk/
 
 ## How to receive user privileges using the integration
 You must configure "usersystemroles" (brugersystemroller) on your "user-facing application" (brugervendt system) in Context Handler.
