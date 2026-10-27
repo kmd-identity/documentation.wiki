@@ -3,7 +3,7 @@ Context Handler is a SAML identity provider (IdP) which is part of the KOMBIT so
 KMD Identity supports both SAML and OpenID applications that would like to integrate with the Context Handler to authenticate (and authorize) users for their user-facing applications ("Brugervendte systemer").
 
 ## Why integrate using KMD Identity
-Integrating to Context Handler via KMD Identity does **not** free the individual KMD products from having to register and maintain their IT-system configuration in Serviceplatformen ([test](https://exttestwww.serviceplatformen.dk/administration/) / [production](https://www.serviceplatformen.dk/administration/)), so you might be wondering why even use KMD Identity for this integration. 
+Integrating to Context Handler via KMD Identity does **not** free the individual KMD products from having to register and maintain their IT-system configuration in Serviceplatformen ([test](https://admin-test.serviceplatformen.dk/) / [production](https://admin.serviceplatformen.dk/)), so you might be wondering why even use KMD Identity for this integration. 
 
 There are three scenarios where it makes sense to use KMD Identity anyway:
 1. If you want to use OAuth/OpenID Connect. Because Context Handler only supports direct integrations via SAML.
