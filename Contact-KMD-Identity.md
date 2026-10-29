@@ -4,7 +4,7 @@ The more information you provide when creating a service request or incident, th
 Always:
 - Write in English
 - Describe the issue or question in the description field
-- Which application (entityId/client_id)?
+- Mention the specific application (entityId/issuer/client_id) and not only product name
 
 Specific to incidents:
   - What did you expect to happen?
