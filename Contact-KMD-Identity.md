@@ -1,7 +1,7 @@
 ## Guidelines for service requests and incidents
 The more information you provide when creating a service request or incident, the faster we can understand your situation and help you.
 
-Always include:
+Always:
 - Write in English
 - Describe the issue or question in the description field
 - Which application (entityId/client_id)?
