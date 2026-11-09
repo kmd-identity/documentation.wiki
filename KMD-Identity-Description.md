@@ -65,6 +65,6 @@ KMD Identity is not a standalone offering and acts as a sub-broker in authentica
 
 KMD Identity follows [KMD Privacy Policy](https://www.kmd.net/privacy-policy) on storing and processing data.
 
-The scope of audit data and diagnostic logging data is defined and described by [“Technical requirements for connection of IT system in NemLog-in”](https://tu.nemlog-in.dk/support/nemlog-in-vejledninger-til-tjenesteudbydere/tekniske-krav-til-tilslutning-af-it-system-i-nemlog-in/) section [“Logging policy”](https://www.nemlog-in.dk/media/nj0gonmj/logningspolitik-for-tjenesteudbydere-v1-4.pdf).
+The scope of audit data and diagnostic logging data is defined and described by [“Technical requirements for connection of IT system in NemLog-in”](https://www.nemlog-in.dk/om-nemlog-in/dokumentation-og-vejledninger) section [“Logging policy”](https://cms.nemlog-in.dk/media/nj0gonmj/logningspolitk-for-tjenesteudbydere-tilsluttet-nemlog-in.pdf).
 
 For the detailed purpose of processing data refer to specific KMD software.
